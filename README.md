@@ -1,5 +1,5 @@
 # Robo-Keychain
-Small keychain in the shape of a robot's head with some LEDS and touch button to turn them on.
+Small keychain in the shape of a robot's head with some LEDS and touch button to turn them on. The mouth is a capacitive touch bit which should turn the LED on when touched.
 
 ## PCB Schematic
 The schematic diagram was fairy straight forward, I just had to find the components in the library.
